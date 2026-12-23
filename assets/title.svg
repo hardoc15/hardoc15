@@ -4,11 +4,10 @@
 <text x="70" y="78" font-family="'Latin Modern Roman','CMU Serif','Computer Modern Serif','Times New Roman',Times,serif" font-size="29" fill="#E6EDF3">Interpretable models for</text>
 <text x="70" y="114" font-family="'Latin Modern Roman','CMU Serif','Computer Modern Serif','Times New Roman',Times,serif" font-size="29" fill="#E6EDF3">biomedical systems, and a few</text>
 <text x="70" y="150" font-family="'Latin Modern Roman','CMU Serif','Computer Modern Serif','Times New Roman',Times,serif" font-size="29" fill="#E6EDF3">other things I have built</text>
-<text x="70" y="200" font-family="'Latin Modern Roman','CMU Serif','Computer Modern Serif','Times New Roman',Times,serif" font-size="19" fill="#E6EDF3">Harrison Cohen<tspan font-size="12" dy="-8">1,2,3</tspan></text>
+<text x="70" y="200" font-family="'Latin Modern Roman','CMU Serif','Computer Modern Serif','Times New Roman',Times,serif" font-size="19" fill="#E6EDF3">Harrison Cohen<tspan font-size="12" dy="-8">1,2</tspan></text>
 <text x="70" y="232" font-family="'Latin Modern Roman','CMU Serif','Computer Modern Serif','Times New Roman',Times,serif" font-size="14" font-style="italic" fill="#8B949E"><tspan font-size="9" dy="-5">1</tspan><tspan dy="5"> Computer Science &amp; Data Science, UNC Chapel Hill</tspan></text>
-<text x="70" y="253" font-family="'Latin Modern Roman','CMU Serif','Computer Modern Serif','Times New Roman',Times,serif" font-size="14" font-style="italic" fill="#8B949E"><tspan font-size="9" dy="-5">2</tspan><tspan dy="5"> Advanced Computational Medicine Lab, UNC School of Medicine</tspan></text>
-<text x="70" y="274" font-family="'Latin Modern Roman','CMU Serif','Computer Modern Serif','Times New Roman',Times,serif" font-size="14" font-style="italic" fill="#8B949E"><tspan font-size="9" dy="-5">3</tspan><tspan dy="5"> PaperTrail, mypapertrail.org</tspan></text>
-<text x="70" y="318" font-family="'Latin Modern Roman','CMU Serif','Computer Modern Serif','Times New Roman',Times,serif" font-size="14" fill="#8B949E">hardoc@unc.edu</text>
+<text x="70" y="253" font-family="'Latin Modern Roman','CMU Serif','Computer Modern Serif','Times New Roman',Times,serif" font-size="14" font-style="italic" fill="#8B949E"><tspan font-size="9" dy="-5">2</tspan><tspan dy="5"> PaperTrail, mypapertrail.org</tspan></text>
+<text x="70" y="297" font-family="'Latin Modern Roman','CMU Serif','Computer Modern Serif','Times New Roman',Times,serif" font-size="14" fill="#8B949E">hardoc@unc.edu</text>
 <text x="710.0" y="34" text-anchor="middle" font-family="'DejaVu Sans','Bitstream Vera Sans',Verdana,Geneva,sans-serif" font-size="12.5" fill="#E6EDF3">tau SUVR on the connectome</text>
 <rect x="560" y="46" width="300" height="270" fill="none" stroke="#C9D1D9" stroke-width=".8"/>
 <ellipse cx="642" cy="181.0" rx="68" ry="126" fill="none" stroke="#30363D" stroke-dasharray="3 4"/>
