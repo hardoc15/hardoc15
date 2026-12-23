@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" font-family="'DejaVu Sans','Bitstream Vera Sans',Verdana,Geneva,sans-serif">
+<rect width="960" height="300" fill="#0D1117"/>
+<text x="530.0" y="26" text-anchor="middle" font-size="13" fill="#E6EDF3">positions, 2025 – 2027</text>
+<line x1="150.0" y1="40" x2="150.0" y2="240" stroke="#30363D" stroke-width=".8"/><line x1="150.0" y1="240" x2="150.0" y2="243.5" stroke="#C9D1D9" stroke-width=".8"/><text x="150.0" y="257" text-anchor="middle" font-size="10.5" fill="#E6EDF3">2025</text>
+<line x1="403.3" y1="40" x2="403.3" y2="240" stroke="#30363D" stroke-width=".8"/><line x1="403.3" y1="240" x2="403.3" y2="243.5" stroke="#C9D1D9" stroke-width=".8"/><text x="403.3" y="257" text-anchor="middle" font-size="10.5" fill="#E6EDF3">2026</text>
+<line x1="656.7" y1="40" x2="656.7" y2="240" stroke="#30363D" stroke-width=".8"/><line x1="656.7" y1="240" x2="656.7" y2="243.5" stroke="#C9D1D9" stroke-width=".8"/><text x="656.7" y="257" text-anchor="middle" font-size="10.5" fill="#E6EDF3">2027</text>
+<line x1="910.0" y1="40" x2="910.0" y2="240" stroke="#30363D" stroke-width=".8"/><line x1="910.0" y1="240" x2="910.0" y2="243.5" stroke="#C9D1D9" stroke-width=".8"/><text x="910.0" y="257" text-anchor="middle" font-size="10.5" fill="#E6EDF3">2028</text>
+<line x1="146.5" y1="60.0" x2="150" y2="60.0" stroke="#C9D1D9" stroke-width=".8"/><text x="142" y="64.0" text-anchor="end" font-size="11.5" fill="#E6EDF3">Bai Lab</text>
+<rect x="234.4" y="48.8" width="0" height="22.4" fill="#ff6b6b" fill-opacity=".85"><animate attributeName="width" values="0;0;168.9;168.9;0;0" keyTimes="0.0000;0.0333;0.1167;0.9333;0.9833;1.0000" dur="12.0s" repeatCount="indefinite"/></rect>
+<line x1="146.5" y1="100.0" x2="150" y2="100.0" stroke="#C9D1D9" stroke-width=".8"/><text x="142" y="104.0" text-anchor="end" font-size="11.5" fill="#E6EDF3">ACM Lab</text>
+<rect x="403.3" y="88.8" width="0" height="22.4" fill="#ff9f40" fill-opacity=".85"><animate attributeName="width" values="0;0;248.1;248.1;0;0" keyTimes="0.0000;0.0833;0.1667;0.9333;0.9833;1.0000" dur="12.0s" repeatCount="indefinite"/></rect>
+<rect x="651.4" y="88.8" width="237.5" height="22.4" fill="none" stroke="#ff9f40" stroke-opacity=".55" stroke-dasharray="3 3" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1667;0.1917;0.9333;0.9833;1.0000" dur="12.0s" repeatCount="indefinite"/></rect>
+<line x1="146.5" y1="140.0" x2="150" y2="140.0" stroke="#C9D1D9" stroke-width=".8"/><text x="142" y="144.0" text-anchor="end" font-size="11.5" fill="#E6EDF3">PaperTrail</text>
+<rect x="445.6" y="128.8" width="0" height="22.4" fill="#4c9be8" fill-opacity=".85"><animate attributeName="width" values="0;0;205.8;205.8;0;0" keyTimes="0.0000;0.1333;0.2167;0.9333;0.9833;1.0000" dur="12.0s" repeatCount="indefinite"/></rect>
+<rect x="651.4" y="128.8" width="237.5" height="22.4" fill="none" stroke="#4c9be8" stroke-opacity=".55" stroke-dasharray="3 3" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.2167;0.2417;0.9333;0.9833;1.0000" dur="12.0s" repeatCount="indefinite"/></rect>
+<line x1="146.5" y1="180.0" x2="150" y2="180.0" stroke="#C9D1D9" stroke-width=".8"/><text x="142" y="184.0" text-anchor="end" font-size="11.5" fill="#E6EDF3">MD Anderson</text>
+<rect x="508.9" y="168.8" width="0" height="22.4" fill="#4cc06b" fill-opacity=".85"><animate attributeName="width" values="0;0;63.3;63.3;0;0" keyTimes="0.0000;0.1833;0.2667;0.9333;0.9833;1.0000" dur="12.0s" repeatCount="indefinite"/></rect>
+<line x1="146.5" y1="220.0" x2="150" y2="220.0" stroke="#C9D1D9" stroke-width=".8"/><text x="142" y="224.0" text-anchor="end" font-size="11.5" fill="#E6EDF3">Senior thesis</text>
+<rect x="572.2" y="208.8" width="0" height="22.4" fill="#b48ae0" fill-opacity=".85"><animate attributeName="width" values="0;0;79.2;79.2;0;0" keyTimes="0.0000;0.2333;0.3167;0.9333;0.9833;1.0000" dur="12.0s" repeatCount="indefinite"/></rect>
+<rect x="651.4" y="208.8" width="89.7" height="22.4" fill="none" stroke="#b48ae0" stroke-opacity=".55" stroke-dasharray="3 3" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.3167;0.3417;0.9333;0.9833;1.0000" dur="12.0s" repeatCount="indefinite"/></rect>
+<line x1="899.4" y1="40" x2="899.4" y2="240" stroke="#E6EDF3" stroke-width="1" stroke-dasharray="1 3"/><text x="895.4" y="52" text-anchor="end" font-size="10" fill="#8B949E">B.S., Dec 2027</text>
+<line x1="651.4" y1="36" x2="651.4" y2="240" stroke="#E6EDF3" stroke-width="1.2" stroke-dasharray="5 3"/><text x="655.4" y="234" font-size="10" fill="#E6EDF3">today</text>
+<rect x="150" y="40" width="760" height="200" fill="none" stroke="#C9D1D9" stroke-width=".8"/>
+<text x="530.0" y="278" text-anchor="middle" font-size="11" fill="#8B949E">solid: done so far · dashed: planned</text>
+</svg>
